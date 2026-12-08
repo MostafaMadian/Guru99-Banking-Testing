@@ -55,11 +55,20 @@ The repository includes the following deliverables:
 - Microsoft Excel
 - Guru99 Banking Demo Application
 
-## Team Collaboration
+## Team Collaboration & Acknowledgments
 
-This project was completed through teamwork, with each member responsible for testing different application modules.
+This project was completed collaboratively, with each team member responsible for testing different application modules.
 
-Special thanks to all team members for their contributions, collaboration, and shared efforts throughout this project.
+Special thanks to all team members for their contributions, collaboration, and efforts throughout this project:
+
+- Youstina William
+- Zainab Elgendy
+- Omar Essam
+- Nour Eldiin
+- Hadeer Saad
+- Mostafa Madian
+
+It was a valuable learning experience made possible through teamwork and shared knowledge.
 
 ## Key Learning Outcomes
 
