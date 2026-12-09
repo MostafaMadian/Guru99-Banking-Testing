@@ -41,13 +41,13 @@ My responsibilities included:
 
 ## Project Documentation
 
-The repository includes the following deliverables:
+The following documents contain the testing deliverables produced during this project:
 
 | Document | Description |
 |---|---|
-| Test Cases | Test scenarios, steps, and expected results |
-| Bug Reports | Documented defects and their details |
-| Traceability Matrix | Mapping requirements to test cases, execution results, and bugs |
+| [Test Cases](./Test-Cases/) | Test scenarios, test steps, test data, and expected results. |
+| [Bug Reports](./Bug-Reports/) | Documented defects, reproduction steps, severity, and priority. |
+| [Traceability Matrix](./Traceability-Matrix/) | Mapping requirements to test cases, execution results, and related bugs. |
 
 ## Tools & Technologies
 
