@@ -49,6 +49,41 @@ The following documents contain the testing deliverables produced during this pr
 | [Bug Reports](./Bug-Reports/) | Documented defects, reproduction steps, severity, and priority. |
 | [Traceability Matrix](./Traceability-Matrix/) | Mapping requirements to test cases, execution results, and related bugs. |
 
+## Project Evidence
+
+### 1. Test Cases – Balance Enquiry
+
+**BE-TC-004: Balance Enquiry with a Valid Account Number**
+
+![Test Case Part 1](./Evidence/Test-Cases/BE-TC-004_Part%201.JPG)
+
+![Test Case Part 2](./Evidence/Test-Cases/BE-TC-004_Part%202.JPG)
+
+![Test Case Part 3](./Evidence/Test-Cases/BE-TC-004_Part%203.JPG)
+
+![Test Case Part 4](./Evidence/Test-Cases/BE-TC-004_Part%204.JPG)
+
+### 2. Bug Reporting – BUG-0001
+
+**Balance Enquiry – System Crash**
+
+![Bug Report Part 1](./Evidence/Bug-Reports/BUG-001_Part%201.JPG)
+
+![Bug Report Part 2](./Evidence/Bug-Reports/BUG-001_Part%202.JPG)
+
+![Bug Report Part 3](./Evidence/Bug-Reports/BUG-001_Part%203.JPG)
+
+### 3. Requirements Traceability Matrix
+
+![RTM Part 1](./Evidence/Traceability-Matrix/RTM_Part%201.JPG)
+
+![RTM Part 2](./Evidence/Traceability-Matrix/RTM_Part%202.JPG)
+
+### 4. Bug Mapping
+
+![Bug Mapping](./Evidence/Bug-Mapping/RTM_BUG_Mapping.JPG)
+
+
 ## Tools & Technologies
 
 - Google Sheets
