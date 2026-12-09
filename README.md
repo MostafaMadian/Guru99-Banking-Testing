@@ -48,6 +48,7 @@ The following documents contain the testing deliverables produced during this pr
 | [Test Cases](./Test-Cases/) | Test scenarios, test steps, test data, and expected results. |
 | [Bug Reports](./Bug-Reports/) | Documented defects, reproduction steps, severity, and priority. |
 | [Traceability Matrix](./Traceability-Matrix/) | Mapping requirements to test cases, execution results, and related bugs. |
+| [Software Requirements Specification (SRS)](./Requirements/Guru99_SRS.pdf) | Original project requirements and functional specifications |
 
 ## Full Project Documentation
 
