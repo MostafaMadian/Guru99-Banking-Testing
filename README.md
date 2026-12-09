@@ -49,6 +49,13 @@ The following documents contain the testing deliverables produced during this pr
 | [Bug Reports](./Bug-Reports/) | Documented defects, reproduction steps, severity, and priority. |
 | [Traceability Matrix](./Traceability-Matrix/) | Mapping requirements to test cases, execution results, and related bugs. |
 
+## Full Project Documentation
+
+The complete project documentation, including the team's original Google Sheets files, is available through the following Google Drive folder:
+
+📁 [View Full Project Documentation on Google Drive](https://drive.google.com/drive/folders/1VJ05AlHXVlCC8S_mRwtyAxj9A06O6877)
+
+
 ## Project Evidence
 
 ### 1. Test Cases – Balance Enquiry
